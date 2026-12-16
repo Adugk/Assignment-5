@@ -61,8 +61,20 @@ p, li, table {
 
 /* || header layout */
 
-nav, article, footer, .secondary {
-  background-color: green;
+article, .secondary {
+  background-color: #e8f5e9; /* text #2a2a2a on this: 12.76:1 */
+}
+
+header, nav, footer {
+  background-color: #1b5e20; /* white on this: 7.87:1 */
+}
+
+header {
+  padding: 1.5rem 0;
+}
+
+footer p {
+  color: white;
 }
 
 article, footer, .secondary {
@@ -75,7 +87,6 @@ article {
 
 nav {
   height: 50px;
-  background-color: ff80ff;
   display: flex;
   padding: 1% 0;
   margin-bottom: 10px;
@@ -99,7 +110,7 @@ nav a {
   font-size: 2rem;
   text-transform: uppercase;
   text-decoration: none;
-  color: black;
+  color: white;
 }
 
 nav .search {
@@ -161,6 +172,16 @@ td {
   text-align: center;
 }
 
+caption {
+  padding: 1rem 0;
+  text-align: left;
+  font-weight: bold;
+}
+
+th[scope="row"] {
+  text-align: left;
+}
+
 th[scope="col"] {
   border-bottom: 1px solid black;
 }
@@ -178,6 +199,12 @@ img, audio {
 
 audio {
   width: 500px;
+}
+
+details.transcript {
+  margin: 1rem 0 2rem;
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 1.6rem;
 }
 
 /* Comments styling */

@@ -16,9 +16,9 @@ Assignment 5 - Web Accessibility: the MDN "Accessibility troubleshooting" bear a
   </head>
 
   <body>
-    <div class="header">
+    <header>
       <h1>Welcome to our wildlife website</h1>
-    </div>
+    </header>
 
     <nav aria-label="Main navigation">
       <ul>
@@ -44,19 +44,20 @@ Assignment 5 - Web Accessibility: the MDN "Accessibility troubleshooting" bear a
         <p>Bears come in two varieties — large and medium. You don't get small bears. If you have seen a small bear, then it was in fact probably a baby bear (cub) from another species.</p>
         <p>Bears can also be classified in terms of their habitat — both large and medium bears are just as at home in urban areas as they are in the countryside. Different habitats encourange different behaviour however, as you'll find out below. The below table also gives you some useful facts about bears.</p>
         <table>
+          <caption>Facts about wild and urban bears: coat, adult size, habitat, lifespan and diet.</caption>
           <thead>
             <tr>
-              <td>Bear Type</td>
-              <td>Coat</td>
-              <td>Adult size</td>
-              <td>Habitat</td>
-              <td>Lifespan</td>
-              <td>Diet</td>
+              <th scope="col">Bear Type</th>
+              <th scope="col">Coat</th>
+              <th scope="col">Adult size</th>
+              <th scope="col">Habitat</th>
+              <th scope="col">Lifespan</th>
+              <th scope="col">Diet</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Wild</td>
+              <th scope="row">Wild</th>
               <td>Brown or black</td>
               <td>1.4 to 2.8 meters</td>
               <td>Woods and forests</td>
@@ -64,7 +65,7 @@ Assignment 5 - Web Accessibility: the MDN "Accessibility troubleshooting" bear a
               <td>Fish, meat, plants</td>
             </tr>
             <tr>
-              <td>Urban</td>
+              <th scope="row">Urban</th>
               <td>North Face</td>
               <td>18 to 22</td>
               <td>Condos and coffee shops</td>
@@ -76,9 +77,9 @@ Assignment 5 - Web Accessibility: the MDN "Accessibility troubleshooting" bear a
 
         <h3>Habitats and Eating habits</h3>
         <p>Wild bears eat a variety of meat, fish, fruit, nuts, and other naturally growing ingredients. In general they will hunt for food themselves in woodland or rivers, but at a push they will track down their sustenance from farms or country houses. They tend to live in relative isolation, in caves, tents, or cottages.</p>
-        <img src="media/wild-bear.jpg">
+        <img src="media/wild-bear.jpg" alt="A large brown bear standing in shallow river water, looking off to the left.">
         <p>Urban (gentrified) bears on the other hand have largely abandoned the old ways. They will hunt other urban creatures if necessary (including other predators like rats and foxes), but prefer to scavenge from readily available urban food outlets like dumpsters, bins, and fast food joints. When food has proven scarce, urban bears have even been known to break into people's kitchens and steal essentials like baked beans, ready meals, and microwave ovens.</p>
-        <img src="media/urban-bear.jpg">
+        <img src="media/urban-bear.jpg" alt="A black and white photo of a pale bear behind the iron bars of a cage, looking tired.">
         <p>Urban bears will sleep anywhere they can, from bus shelters and parks, to the toilets in McDonald's, to their own apartment.</p>
         <h3>Mating rituals</h3>
         <p>Bears are romantic creatures by nature, and will naturally look for a mate that they can spend the rest of their lives with. They will woo a potential suitor by making their dwelling look attractive — for example with cave paintings or a bed of reeds in the case of a wild bear, and mood lighting and a Michael Bublé CD in the case of an urban bear.</p>
@@ -86,8 +87,12 @@ Assignment 5 - Web Accessibility: the MDN "Accessibility troubleshooting" bear a
         <audio controls>
           <source src="media/bear.mp3" type="audio/mp3">
           <source src="media/bear.ogg" type="audio/ogg">
-          <p>It looks like your browser doesn't support HTML5 audio players.</p>
+          <p>It looks like your browser doesn't support HTML5 audio players. You can <a href="media/bear.mp3">download the audio file (MP3)</a> or <a href="media/bear.ogg">the Ogg version</a> instead.</p>
         </audio>
+        <details class="transcript">
+          <summary>Read the audio transcript</summary>
+          <p>This isn't really an audio fact file about bears, but it is an audio file that you can transcribe.</p>
+        </details>
 
         <aside>
 
