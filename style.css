@@ -216,6 +216,7 @@ details.transcript {
 
 .show-hide {
   cursor: pointer;
+  font-family: 'Open Sans Condensed', sans-serif;
 }
 
 .comments h2 {
@@ -284,4 +285,45 @@ details.transcript {
 
 .comment-container li p:nth-child(2) {
   flex: 5;
+}
+
+/* || accessibility extras */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: 3px solid #ffb300;
+  outline-offset: 2px;
+}
+
+@media (max-width: 1024px) {
+  body {
+    width: 100%;
+    min-width: 0;
+  }
+
+  main, nav, .comment-form .flex-pair, .comment-container li {
+    flex-direction: column;
+  }
+
+  nav {
+    height: auto;
+  }
+
+  article {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  audio {
+    width: 100%;
+  }
 }

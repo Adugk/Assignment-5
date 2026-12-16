@@ -16,9 +16,11 @@ showHideBtn.onclick = function() {
   let showHideText = showHideBtn.textContent;
   if(showHideText === 'Show comments') {
     showHideBtn.textContent = 'Hide comments';
+    showHideBtn.setAttribute('aria-expanded', 'true');
     commentWrapper.style.display = 'block';
   } else {
     showHideBtn.textContent = 'Show comments';
+    showHideBtn.setAttribute('aria-expanded', 'false');
     commentWrapper.style.display = 'none';
   }
 };
@@ -29,6 +31,15 @@ const form = document.querySelector('.comment-form');
 const nameField = document.querySelector('#name');
 const commentField = document.querySelector('#comment');
 const list = document.querySelector('.comment-container');
+const status = document.querySelector('#comment-status');
+
+// tell screen reader users how many comments there are
+function announceCount() {
+  const n = list.children.length;
+  status.textContent = n + (n === 1 ? ' comment' : ' comments') + ' available';
+}
+
+announceCount();
 
 form.onsubmit = function(e) {
   e.preventDefault();
@@ -51,4 +62,5 @@ function submitComment() {
 
   nameField.value = '';
   commentField.value = '';
+  announceCount();
 }

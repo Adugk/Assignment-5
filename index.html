@@ -102,20 +102,20 @@ Assignment 5 - Web Accessibility: the MDN "Accessibility troubleshooting" bear a
 
         </aside>
         <section class="comments">
-          <div class="show-hide">Show comments</div>
+          <button type="button" class="show-hide" aria-expanded="false" aria-controls="comment-wrapper">Show comments</button>
 
-          <div class="comment-wrapper">
+          <div class="comment-wrapper" id="comment-wrapper">
 
             <h2>Add comment</h2>
 
             <form class="comment-form">
               <div class="flex-pair">
-                Your name:
-                <input type="text" name="name" id="name" placeholder="Enter your name">
+                <label for="name">Your name:</label>
+                <input type="text" name="name" id="name" placeholder="Enter your name" required>
               </div>
               <div class="flex-pair">
-                Your comment:
-                <input type="text" name="comment" id="comment" placeholder="Enter your comment">
+                <label for="comment">Your comment:</label>
+                <input type="text" name="comment" id="comment" placeholder="Enter your comment" required>
               </div>
               <div>
                 <input type="submit" value="Submit comment">
@@ -123,6 +123,8 @@ Assignment 5 - Web Accessibility: the MDN "Accessibility troubleshooting" bear a
             </form>
 
             <h2>Comments</h2>
+
+            <p class="visually-hidden" id="comment-status" role="status"></p>
 
             <ul class="comment-container">
 
