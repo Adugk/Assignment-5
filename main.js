@@ -1,3 +1,10 @@
+/*
+Name: Adonay Girma Kebede
+File: main.js
+Date: 15 December 2026
+Assignment 5 - Web Accessibility: show/hide comments and add-comment behaviour.
+*/
+
 // functionality for showing/hiding the comments section
 
 const showHideBtn = document.querySelector('.show-hide');
